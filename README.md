@@ -62,3 +62,4 @@ Set up your own hotkeys and a region preset on day one, and leave the default au
 Tinytake Pro is a product name used here for descriptive purposes. Windows is a trademark of Microsoft Corporation. Clip behavior, presets, and export options may differ between Tinytake Pro versions, so check your build's release notes.
 
 <!-- m:ea6c4e002f -->
+
